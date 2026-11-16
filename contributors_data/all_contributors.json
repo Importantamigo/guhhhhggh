@@ -181,7 +181,7 @@
   {
     "username": "Juby210",
     "avatarUrl": "https://avatars.githubusercontent.com/u/31005896?v=4",
-    "commits": 363,
+    "commits": 364,
     "repositories": [
       {
         "name": "Aliucord/libzip",
@@ -225,7 +225,7 @@
       },
       {
         "name": "Aliucord/badges",
-        "commits": 13
+        "commits": 14
       },
       {
         "name": "Aliucord/AliucordRN",
