@@ -66,11 +66,11 @@
   {
     "username": "Canny1913",
     "avatarUrl": "https://avatars.githubusercontent.com/u/198346728?v=4",
-    "commits": 21,
+    "commits": 22,
     "repositories": [
       {
         "name": "Aliucord/Aliucord",
-        "commits": 20
+        "commits": 21
       },
       {
         "name": "Aliucord/gradle-plugin",
